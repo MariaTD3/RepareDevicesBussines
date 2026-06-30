@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fix My Tech</title>
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+<body>
+    <header class="header-principal">
+         <div class="logo">
+                🛠 FIX MY TECH
+        </div>
+        <nav class="menu">
+            <a href="">INICIO</a>
+            <a href="">TARIFAS</a>
+            <a href="">SERVICIOS</a>
+            <a href="#contacto" class = "boton-contacto">CONTACTO</a>
+            <a href="#reparaciones">REPARACIONES</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>FIX MY TECH</h1>
+        <h2>REPARACIÓN DE DISPOSITIVOS</h2>
+        <p>¿La batería de tu Smartphone no te dura?¿Tienes la pantalla rota?</p>
+        <p>Nosotros tenemos la solución</p>
+    </section>
+
+    <section id= "contacto" class="seccion-contacto">
+
+        <form action="procesar.php" method="POST" class="contenedor-formulario">
+
+            <h2>SOLICITUD DE REPARACIÓN</h2>
+            <P>Danos información detallada de tu problema adjuntando tus datos y te responderemos en menos de 24h</P>
+
+            <div class="grupo-input">
+            <label for="nombre">NOMBRE COMPLETO</label>
+            <input type="text" id="nombre" name = "cliente" placeholder="Tu nombre completo" required></input>
+            </div>
+
+            <div class="grupo-input">
+            <label for="nombre">CORREO ELECTRÓNICO</label>
+            <input type="email" id="email" name = "email" placeholder="Tu correo electrónico" required></input>
+            </div>
+
+            <div class="grupo-input">
+            <label for="nombre">NUMERO DE TELÉFONO</label>
+            <input type="tel" id="telefono" name = "telefono" placeholder="Tu teléfono" required></input>
+            </div>
+            
+            <div class="grupo-input">
+            <label for="nombre">MODELO DE TU TELEFONO</label>
+            <input type="text" id="modelo" name = "modelo-telefono" placeholder="Modelo del telefono" required></input>
+            </div>
+
+            <div class="grupo-input">
+            <label for="nombre">PROBLEMA</label>
+            <textarea name = "problema" id="problema" placeholder="Describe brevemente tu problema" required></textarea>
+            </div>
+
+            <button class = "boton" type="submit">ENVIAR SOLICITUD</button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>2026 - FIX MY TECH - ALL RIGHTS RESERVED</p>
+    </footer>
+    
+</body>
+</html>

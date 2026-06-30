@@ -1,0 +1,263 @@
+
+@font-face {
+    font-family: "GoodTimes";
+    src: url('good_times/Good\ Times\ Rg.otf');
+}
+
+* {
+    padding:0;
+    margin: 0;
+}
+
+.header-principal {
+    background-color: #0f172a;
+    color: #f8fafc;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+    font-family: "GoodTimes";
+}
+
+
+body {
+    font-family: "Helvetica", Arial, sans-serif;
+    background-color:#f8fafc;
+}
+.menu a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 200px;
+}
+
+.menu a:hover {
+    color: #f8fafc;
+}
+
+.menu .boton-contacto {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: #334155;
+    color: #f8fafc;
+}
+
+.menu .boton-contacto:hover {
+    background-color: #90a3b9;
+}
+
+.hero {
+    background: linear-gradient(to bottom, #1e293b, #90a3b9 );
+    color: #f8fafc;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 350px;
+}
+
+.hero p {
+    margin-top: 10px;
+    margin-bottom: 0;
+    
+}
+
+.hero h1 {
+    font-size: 100px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    letter-spacing: 7px;
+    word-spacing: 100%;
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-family: "GoodTimes";
+}
+
+
+
+.seccion-contacto {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor-formulario {
+    background-color: #90a3b9d0;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 700px;
+    box-shadow: 10px 10px 40px #404243a8;
+}
+
+.contenedor-formulario p {
+    margin-bottom: 40px;
+    color: #0f172a;
+}
+
+.contenedor-formulario h2 {
+    font-family:"GoodTimes";
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.grupo-input {
+    margin-bottom: 25px;
+    color: #0f172a;
+}
+
+.grupo-input label {
+    display: block;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.grupo-input input {
+    width: 100%;
+    margin-top:10px;
+    padding: 7px;
+    border-radius: 5px;
+    border: none;
+    box-sizing: border-box;
+}
+
+.grupo-input textarea {
+    width: 100%;
+    margin-top:10px;
+    padding: 7px;
+    border-radius: 5px;
+    border: none;
+    box-sizing: border-box;
+}
+
+.boton {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color:#0f172a;
+    color: #f8fafc;
+    border: none; 
+    width: 100%;
+}
+
+.boton:hover {
+    background-color: #90a3b9;
+    cursor: pointer;
+}
+
+
+
+footer {
+    background-color:  #0f172a;
+    color: #90a3b9;
+    text-align: center;
+    padding: 30px;
+}
+
+.seccion-contacto-enviado {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    width: 100vw;
+    box-sizing: border-box;
+}
+
+.contenedor-formulario-enviado h2 {
+    margin-bottom: 20px;
+}
+
+.contenedor-formulario-enviado {
+    background-color: #90a3b9d0;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 700px;
+    box-shadow: 10px 10px 40px #404243a8;
+    box-sizing: border-box;
+    color: #0f172a;
+}
+
+.contenedor-formulario-enviado p{
+ margin-bottom: 10px;
+}
+
+
+/* Estilos específicos para el panel de técnicos */
+
+.contenedor-panel {
+    max-width: 1200px; 
+    margin: 40px auto; /* con el margin auto a los lados se separa automáticamente de los lados */
+    padding: 0 20px;
+}
+
+.header-panel {
+    display: flex;
+    justify-content: space-between; /*Se organizan todos en una línea y espaciados*/
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid;
+    padding-bottom: 15px;
+}
+
+.contador-peticiones {
+    background-color: #cbd5e1;
+    color: #0f172a;
+    padding: 7px 15px;
+    border-radius: 5px;
+}
+
+.tabla-reparaciones {
+    width: 100%;
+    background-color: #cbd5e1af;
+    border-radius: 10px;
+    padding: 5px;
+    box-shadow: 15px 15px 35px #3341555d;
+}
+
+.tabla-reparaciones th {
+    background-color: #1e293b;
+    color: #f8fafc;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.tabla-reparaciones td {
+    padding: 15px;
+    border-bottom: 1px solid  #90a3b9;
+    font-size: 15px;
+    vertical-align: top;
+    border-radius: 5px;
+}
+
+.tabla-reparaciones tr:hover {
+    background-color:#90a3b9;
+}
+
+.descripcion-texto {
+    color: #334155;
+}
+
+.reparar {
+    background-color:#90a3b9;
+    color: #0f172a;
+    border-radius: 5px;
+    padding: 8px;;
+    border: none;
+}
+
+.reparar:hover {
+    background-color: #cbd5e1;
+    color: #0f172a;
+    cursor: pointer;
+}
